@@ -1,0 +1,19 @@
+{
+  "name": "luca-a-living-universe",
+  "version": "0.4.1",
+  "private": true,
+  "description": "Native biology strategy campaign with a living 3D ecosystem",
+  "scripts": {
+    "test": "node tests/campaign.test.cjs",
+    "start": "python3 tools/serve.py",
+    "test:browser": "node tests/browser-campaign.cjs && node tests/browser-resilience.cjs",
+    "test:native": "godot --headless --path native --script res://tests/campaign_test.gd",
+    "test:native-ui": "godot --headless --path native --script res://tests/ui_test.gd",
+    "test:ecology": "godot --headless --path native --script res://tests/ecology_test.gd",
+    "test:living-ui": "godot --headless --path native --script res://tests/living_ui_test.gd",
+    "test:performance": "godot --headless --path native --script res://tests/performance_regression_test.gd"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

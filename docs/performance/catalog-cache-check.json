@@ -1,0 +1,377 @@
+{
+  "cpu": "Intel(R) Core(TM) i9-14900HX",
+  "duration_s": 36.00983,
+  "engine": "4.7.2-stable (official)",
+  "fps_cap": 60,
+  "frames": 1648,
+  "generation": 7,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "graphics_warmup_ms": 342.747,
+  "logical_viewport": "(1440.0, 900.0)",
+  "notes": "Wall-clock frame intervals include action and transition stalls. Render timings are Godot viewport timestamps. Controlled fixture, not human play; existing progress untouched.",
+  "operations": [
+    {
+      "costs": {
+        "model_ms": 0.618,
+        "save_ms": 3.853,
+        "ui_and_visual_ms": 28.417
+      },
+      "kind": "campaign_action",
+      "ms": 32.922,
+      "time_s": 9.003577
+    },
+    {
+      "costs": {
+        "model_ms": 0.692,
+        "save_ms": 6.476,
+        "ui_and_visual_ms": 24.062
+      },
+      "kind": "campaign_action",
+      "ms": 31.266,
+      "time_s": 11.021615
+    },
+    {
+      "costs": {
+        "model_ms": 0.812,
+        "save_ms": 6.203,
+        "ui_and_visual_ms": 22.906
+      },
+      "kind": "campaign_action",
+      "ms": 29.956,
+      "time_s": 13.035263
+    },
+    {
+      "costs": {
+        "model_ms": 1.207,
+        "save_ms": 6.854,
+        "ui_and_visual_ms": 25.887
+      },
+      "kind": "campaign_action",
+      "ms": 33.995,
+      "time_s": 15.182671
+    },
+    {
+      "costs": {
+        "model_ms": 1.005,
+        "save_ms": 8.208,
+        "ui_and_visual_ms": 24.665
+      },
+      "kind": "campaign_action",
+      "ms": 33.924,
+      "time_s": 17.182901
+    },
+    {
+      "costs": {
+        "model_ms": 1.477,
+        "save_ms": 6.694,
+        "ui_and_visual_ms": 25.654
+      },
+      "kind": "campaign_action",
+      "ms": 33.864,
+      "time_s": 19.184763
+    },
+    {
+      "costs": {
+        "model_ms": 0.917,
+        "save_ms": 5.574,
+        "ui_and_visual_ms": 22.167
+      },
+      "kind": "campaign_action",
+      "ms": 28.701,
+      "time_s": 21.197138
+    },
+    {
+      "kind": "scene_switch",
+      "ms": 0.056,
+      "scope": 0,
+      "time_s": 21.895705
+    },
+    {
+      "kind": "scene_switch",
+      "ms": 0.047,
+      "scope": 1,
+      "time_s": 25.612212
+    },
+    {
+      "kind": "scene_switch",
+      "ms": 0.062,
+      "scope": 2,
+      "time_s": 29.69239
+    },
+    {
+      "kind": "observation_open",
+      "ms": 8.609,
+      "time_s": 30.611913
+    }
+  ],
+  "pipeline_end": {
+    "PIPELINE_COMPILATIONS_CANVAS": 2.0,
+    "PIPELINE_COMPILATIONS_DRAW": 0.0,
+    "PIPELINE_COMPILATIONS_MESH": 0.0,
+    "PIPELINE_COMPILATIONS_SPECIALIZATION": 13.0,
+    "PIPELINE_COMPILATIONS_SURFACE": 15.0
+  },
+  "pipeline_start": {
+    "PIPELINE_COMPILATIONS_CANVAS": 2.0,
+    "PIPELINE_COMPILATIONS_DRAW": 0.0,
+    "PIPELINE_COMPILATIONS_MESH": 0.0,
+    "PIPELINE_COMPILATIONS_SPECIALIZATION": 13.0,
+    "PIPELINE_COMPILATIONS_SURFACE": 15.0
+  },
+  "platform": "Windows",
+  "quality": "Balanced",
+  "render_scale": 0.850000023841858,
+  "renderer": "forward_plus",
+  "segments": {
+    "campaign_actions": {
+      "cpu_render_ms": {
+        "max": 1.56400001049042,
+        "mean": 0.468745011381987,
+        "p50": 0.433999985456467,
+        "p95": 0.697000026702881,
+        "p99": 1.13199996948242
+      },
+      "draw_calls": {
+        "max": 129.0,
+        "mean": 128.991130820399,
+        "p50": 129.0,
+        "p95": 129.0,
+        "p99": 129.0
+      },
+      "end_pipelines": {
+        "PIPELINE_COMPILATIONS_CANVAS": 2.0,
+        "PIPELINE_COMPILATIONS_DRAW": 0.0,
+        "PIPELINE_COMPILATIONS_MESH": 0.0,
+        "PIPELINE_COMPILATIONS_SPECIALIZATION": 13.0,
+        "PIPELINE_COMPILATIONS_SURFACE": 15.0
+      },
+      "frames": 451,
+      "gpu_render_ms": {
+        "max": 4.24900007247925,
+        "mean": 3.5863392413852,
+        "p50": 3.70099997520447,
+        "p95": 4.02899980545044,
+        "p99": 4.12599992752075
+      },
+      "nodes": {
+        "max": 1009.0,
+        "mean": 1008.78935698448,
+        "p50": 1009.0,
+        "p95": 1009.0,
+        "p99": 1009.0
+      },
+      "over_100_ms": 10,
+      "over_33_ms": 20,
+      "over_50_ms": 11,
+      "process_ms": {
+        "max": 521.274,
+        "mean": 214.923192904657,
+        "p50": 47.223,
+        "p95": 499.16,
+        "p99": 521.274
+      },
+      "start_pipelines": {
+        "PIPELINE_COMPILATIONS_CANVAS": 2.0,
+        "PIPELINE_COMPILATIONS_DRAW": 0.0,
+        "PIPELINE_COMPILATIONS_MESH": 0.0,
+        "PIPELINE_COMPILATIONS_SPECIALIZATION": 13.0,
+        "PIPELINE_COMPILATIONS_SURFACE": 15.0
+      },
+      "wall_frame_ms": {
+        "max": 521.445,
+        "mean": 27.5158514412417,
+        "p50": 16.661,
+        "p95": 22.213,
+        "p99": 498.5
+      }
+    },
+    "dense_observation": {
+      "cpu_render_ms": {
+        "max": 2.48099994659424,
+        "mean": 0.464598684261243,
+        "p50": 0.400999993085861,
+        "p95": 0.833999991416931,
+        "p99": 1.31900000572205
+      },
+      "draw_calls": {
+        "max": 125.0,
+        "mean": 124.811403508772,
+        "p50": 125.0,
+        "p95": 125.0,
+        "p99": 125.0
+      },
+      "end_pipelines": {
+        "PIPELINE_COMPILATIONS_CANVAS": 2.0,
+        "PIPELINE_COMPILATIONS_DRAW": 0.0,
+        "PIPELINE_COMPILATIONS_MESH": 0.0,
+        "PIPELINE_COMPILATIONS_SPECIALIZATION": 13.0,
+        "PIPELINE_COMPILATIONS_SURFACE": 15.0
+      },
+      "frames": 456,
+      "gpu_render_ms": {
+        "max": 3.90199995040894,
+        "mean": 0.897002191527894,
+        "p50": 0.27700001001358,
+        "p95": 3.36299991607666,
+        "p99": 3.7409999370575
+      },
+      "nodes": {
+        "max": 918.0,
+        "mean": 914.008771929825,
+        "p50": 914.0,
+        "p95": 914.0,
+        "p99": 914.0
+      },
+      "over_100_ms": 3,
+      "over_33_ms": 3,
+      "over_50_ms": 3,
+      "process_ms": {
+        "max": 497.701,
+        "mean": 120.619730263158,
+        "p50": 3.799,
+        "p95": 497.701,
+        "p99": 497.701
+      },
+      "start_pipelines": {
+        "PIPELINE_COMPILATIONS_CANVAS": 2.0,
+        "PIPELINE_COMPILATIONS_DRAW": 0.0,
+        "PIPELINE_COMPILATIONS_MESH": 0.0,
+        "PIPELINE_COMPILATIONS_SPECIALIZATION": 13.0,
+        "PIPELINE_COMPILATIONS_SURFACE": 15.0
+      },
+      "wall_frame_ms": {
+        "max": 500.057,
+        "mean": 19.7107412280702,
+        "p50": 16.663,
+        "p95": 17.619,
+        "p99": 21.089
+      }
+    },
+    "observation_return": {
+      "cpu_render_ms": {
+        "max": 3.96000003814697,
+        "mean": 0.934837839994076,
+        "p50": 0.799000024795532,
+        "p95": 1.51199996471405,
+        "p99": 1.73800003528595
+      },
+      "draw_calls": {
+        "max": 139.0,
+        "mean": 125.047297297297,
+        "p50": 125.0,
+        "p95": 125.0,
+        "p99": 125.0
+      },
+      "end_pipelines": {
+        "PIPELINE_COMPILATIONS_CANVAS": 2.0,
+        "PIPELINE_COMPILATIONS_DRAW": 0.0,
+        "PIPELINE_COMPILATIONS_MESH": 0.0,
+        "PIPELINE_COMPILATIONS_SPECIALIZATION": 13.0,
+        "PIPELINE_COMPILATIONS_SURFACE": 15.0
+      },
+      "frames": 296,
+      "gpu_render_ms": {
+        "max": 4.95800018310547,
+        "mean": 4.42330404954988,
+        "p50": 4.48799991607666,
+        "p95": 4.86299991607666,
+        "p99": 4.91200017929077
+      },
+      "nodes": {
+        "max": 1009.0,
+        "mean": 933.256756756757,
+        "p50": 933.0,
+        "p95": 933.0,
+        "p99": 933.0
+      },
+      "over_100_ms": 1,
+      "over_33_ms": 1,
+      "over_50_ms": 1,
+      "process_ms": {
+        "max": 498.3,
+        "mean": 152.627729729729,
+        "p50": 20.809,
+        "p95": 498.3,
+        "p99": 498.3
+      },
+      "start_pipelines": {
+        "PIPELINE_COMPILATIONS_CANVAS": 2.0,
+        "PIPELINE_COMPILATIONS_DRAW": 0.0,
+        "PIPELINE_COMPILATIONS_MESH": 0.0,
+        "PIPELINE_COMPILATIONS_SPECIALIZATION": 13.0,
+        "PIPELINE_COMPILATIONS_SURFACE": 15.0
+      },
+      "wall_frame_ms": {
+        "max": 498.296,
+        "mean": 18.3020371621622,
+        "p50": 16.711,
+        "p95": 19.535,
+        "p99": 21.02
+      }
+    },
+    "scene_transitions": {
+      "cpu_render_ms": {
+        "max": 1.51800000667572,
+        "mean": 0.449784269024817,
+        "p50": 0.407000005245209,
+        "p95": 0.667999982833862,
+        "p99": 1.24899995326996
+      },
+      "draw_calls": {
+        "max": 139.0,
+        "mean": 130.696629213483,
+        "p50": 130.0,
+        "p95": 139.0,
+        "p99": 139.0
+      },
+      "end_pipelines": {
+        "PIPELINE_COMPILATIONS_CANVAS": 2.0,
+        "PIPELINE_COMPILATIONS_DRAW": 0.0,
+        "PIPELINE_COMPILATIONS_MESH": 0.0,
+        "PIPELINE_COMPILATIONS_SPECIALIZATION": 13.0,
+        "PIPELINE_COMPILATIONS_SURFACE": 15.0
+      },
+      "frames": 445,
+      "gpu_render_ms": {
+        "max": 4.27899980545044,
+        "mean": 3.7569730297903,
+        "p50": 3.84999990463257,
+        "p95": 4.11899995803833,
+        "p99": 4.23099994659424
+      },
+      "nodes": {
+        "max": 1009.0,
+        "mean": 1009.0,
+        "p50": 1009.0,
+        "p95": 1009.0,
+        "p99": 1009.0
+      },
+      "over_100_ms": 4,
+      "over_33_ms": 4,
+      "over_50_ms": 4,
+      "process_ms": {
+        "max": 502.199,
+        "mean": 175.526892134832,
+        "p50": 20.03,
+        "p95": 502.199,
+        "p99": 502.199
+      },
+      "start_pipelines": {
+        "PIPELINE_COMPILATIONS_CANVAS": 2.0,
+        "PIPELINE_COMPILATIONS_DRAW": 0.0,
+        "PIPELINE_COMPILATIONS_MESH": 0.0,
+        "PIPELINE_COMPILATIONS_SPECIALIZATION": 13.0,
+        "PIPELINE_COMPILATIONS_SURFACE": 15.0
+      },
+      "wall_frame_ms": {
+        "max": 502.296,
+        "mean": 20.662202247191,
+        "p50": 16.728,
+        "p95": 19.423,
+        "p99": 32.601
+      }
+    }
+  },
+  "wall_fps": 45.7652813134636,
+  "window_size": "(1280, 800)"
+}
