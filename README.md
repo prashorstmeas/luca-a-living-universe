@@ -1,6 +1,11 @@
 # LUCA: A Living Universe
 
+[![CI](https://github.com/prashorstmeas/luca-a-living-universe/actions/workflows/ci.yml/badge.svg)](https://github.com/prashorstmeas/luca-a-living-universe/actions/workflows/ci.yml)
+[![Play Online](https://img.shields.io/badge/Play%20in%20Browser-prashorstmeas.github.io%2Fluca--a--living--universe-145c63)](https://prashorstmeas.github.io/luca-a-living-universe/)
+
 **Author:** Prashorst (Eric) Meas
+
+**Play the 5-epoch browser campaign online:** [prashorstmeas.github.io/luca-a-living-universe/](https://prashorstmeas.github.io/luca-a-living-universe/) · **Desktop builds (Windows / Linux):** available on the [Releases page](https://github.com/prashorstmeas/luca-a-living-universe/releases).
 
 **Native performance update v0.4.1 is playable.** The complete campaign has been ported to Godot 4.7.2 with 3D scenes, native controls, saves, and Windows/Linux executables. The native update adds visible adaptations, rivals, grazers, mutualists, environmental particles, ecological actions, and an observation view. The browser version is retained below as the classic campaign.
 
